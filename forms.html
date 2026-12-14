@@ -40,29 +40,29 @@
             </div>
                         <nav class="sidebar-nav" id="sidebarNavAccordion">
                 <!-- Getting Started -->
-                <div class="nav-group-title collapsed" data-bs-toggle="collapse" data-bs-target="#collapseGettingStarted" aria-expanded="false">
+                <button type="button" class="nav-group-title collapsed" data-bs-toggle="collapse" data-bs-target="#collapseGettingStarted" aria-expanded="false" aria-controls="collapseGettingStarted">
                     Getting Started
                     <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </div>
+                </button>
                 <div class="collapse" id="collapseGettingStarted" data-bs-parent="#sidebarNavAccordion">
                     <a href="index.html" class="nav-sub-item">Overview</a>
                 </div>
 
                 <!-- Foundations -->
-                <div class="nav-group-title collapsed" data-bs-toggle="collapse" data-bs-target="#collapseFoundations" aria-expanded="false">
+                <button type="button" class="nav-group-title collapsed" data-bs-toggle="collapse" data-bs-target="#collapseFoundations" aria-expanded="false" aria-controls="collapseFoundations">
                     Foundations
                     <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </div>
+                </button>
                 <div class="collapse" id="collapseFoundations" data-bs-parent="#sidebarNavAccordion">
                     <a href="colors.html" class="nav-sub-item">Colors</a>
                     <a href="typography.html" class="nav-sub-item">Typography</a>
                 </div>
 
                 <!-- Layout -->
-                <div class="nav-group-title collapsed" data-bs-toggle="collapse" data-bs-target="#collapseLayout" aria-expanded="false">
+                <button type="button" class="nav-group-title collapsed" data-bs-toggle="collapse" data-bs-target="#collapseLayout" aria-expanded="false" aria-controls="collapseLayout">
                     Layout
                     <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </div>
+                </button>
                 <div class="collapse" id="collapseLayout" data-bs-parent="#sidebarNavAccordion">
                     <a href="grid.html" class="nav-sub-item">Grid system</a>
                     <a href="stacks.html" class="nav-sub-item">Stacks</a>
@@ -70,10 +70,10 @@
                 </div>
 
                 <!-- Components -->
-                <div class="nav-group-title collapsed" data-bs-toggle="collapse" data-bs-target="#collapseComponents" aria-expanded="false">
+                <button type="button" class="nav-group-title collapsed" data-bs-toggle="collapse" data-bs-target="#collapseComponents" aria-expanded="false" aria-controls="collapseComponents">
                     Components
                     <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </div>
+                </button>
                 <div class="collapse" id="collapseComponents" data-bs-parent="#sidebarNavAccordion">
                     <!-- 23 Component Links -->
                     <a href="accordion.html" class="nav-sub-item">Accordion</a>
@@ -104,19 +104,19 @@
                 </div>
 
                 <!-- Forms -->
-                <div class="nav-group-title mb-4" data-bs-toggle="collapse" data-bs-target="#collapseForms" aria-expanded="true">
+                <button type="button" class="nav-group-title mb-4" data-bs-toggle="collapse" data-bs-target="#collapseForms" aria-expanded="true" aria-controls="collapseForms">
                     Forms
                     <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </div>
+                </button>
                 <div class="collapse show" id="collapseForms" data-bs-parent="#sidebarNavAccordion">
                     <a href="forms.html" class="nav-sub-item active">Forms</a>
                 </div>
 
                 <!-- Examples -->
-                <div class="nav-group-title collapsed mb-4" data-bs-toggle="collapse" data-bs-target="#collapseExamples" aria-expanded="false">
+                <button type="button" class="nav-group-title collapsed mb-4" data-bs-toggle="collapse" data-bs-target="#collapseExamples" aria-expanded="false" aria-controls="collapseExamples">
                     Examples
                     <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </div>
+                </button>
                 <div class="collapse" id="collapseExamples" data-bs-parent="#sidebarNavAccordion">
                     <a href="examples.html" class="nav-sub-item">Overview</a>
                     <a href="example-login.html" class="nav-sub-item">Sign-in Page</a>
@@ -166,7 +166,7 @@
                         <button class="btn btn-primary w-100">Sign In</button>
                     </div>
                 </div>
-                <div class="code-toggle" data-target="code-forms">Show Code</div>
+                <button type="button" class="code-toggle" data-target="code-forms" aria-controls="code-forms" aria-expanded="false">Show Code</button>
                 <pre class="component-code" id="code-forms"><code>&lt;div class="mb-3"&gt;
   &lt;label class="form-label"&gt;Email Address&lt;/label&gt;
   &lt;input type="email" class="form-control" placeholder="name@example.com"&gt;
@@ -209,7 +209,7 @@
                             aria-label="readonly input example" readonly>
                     </div>
                 </div>
-                <div class="code-toggle" data-target="code-form-control">Show Code</div>
+                <button type="button" class="code-toggle" data-target="code-form-control" aria-controls="code-form-control" aria-expanded="false">Show Code</button>
                 <pre class="component-code" id="code-form-control"><code>&lt;div class="mb-3"&gt;
   &lt;label for="exampleInput1" class="form-label"&gt;Email address&lt;/label&gt;
   &lt;input type="email" class="form-control" id="exampleInput1" placeholder="name@example.com"&gt;
@@ -244,7 +244,7 @@
                         <option selected>Disabled select menu</option>
                     </select>
                 </div>
-                <div class="code-toggle" data-target="code-select">Show Code</div>
+                <button type="button" class="code-toggle" data-target="code-select" aria-controls="code-select" aria-expanded="false">Show Code</button>
                 <pre class="component-code" id="code-select"><code>&lt;select class="form-select" aria-label="Default select example"&gt;
   &lt;option selected&gt;Open this select menu&lt;/option&gt;
   &lt;option value="1"&gt;One&lt;/option&gt;
@@ -313,7 +313,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="code-toggle" data-target="code-checks">Show Code</div>
+                <button type="button" class="code-toggle" data-target="code-checks" aria-controls="code-checks" aria-expanded="false">Show Code</button>
                 <pre class="component-code" id="code-checks"><code>&lt;!-- Checkbox --&gt;
 &lt;div class="form-check"&gt;
   &lt;input class="form-check-input" type="checkbox" value="" id="defaultCheck1"&gt;
@@ -345,7 +345,7 @@
                     <label for="disabledRange" class="form-label mt-3">Disabled range</label>
                     <input type="range" class="form-range" id="disabledRange" disabled>
                 </div>
-                <div class="code-toggle" data-target="code-range">Show Code</div>
+                <button type="button" class="code-toggle" data-target="code-range" aria-controls="code-range" aria-expanded="false">Show Code</button>
                 <pre class="component-code" id="code-range"><code>&lt;label for="customRange1" class="form-label"&gt;Example range&lt;/label&gt;
 &lt;input type="range" class="form-range" id="customRange1"&gt;</code></pre>
             </section>
@@ -379,7 +379,7 @@
                         <button class="btn btn-outline-primary" type="button" id="button-addon2">Search</button>
                     </div>
                 </div>
-                <div class="code-toggle" data-target="code-input-group">Show Code</div>
+                <button type="button" class="code-toggle" data-target="code-input-group" aria-controls="code-input-group" aria-expanded="false">Show Code</button>
                 <pre class="component-code" id="code-input-group"><code>&lt;div class="input-group mb-3"&gt;
   &lt;span class="input-group-text" id="basic-addon1"&gt;@&lt;/span&gt;
   &lt;input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1"&gt;
@@ -411,7 +411,7 @@
                         <label for="floatingTextarea">Comments</label>
                     </div>
                 </div>
-                <div class="code-toggle" data-target="code-floating">Show Code</div>
+                <button type="button" class="code-toggle" data-target="code-floating" aria-controls="code-floating" aria-expanded="false">Show Code</button>
                 <pre class="component-code" id="code-floating"><code>&lt;div class="form-floating mb-3"&gt;
   &lt;input type="email" class="form-control" id="floatingInput" placeholder="name@example.com"&gt;
   &lt;label for="floatingInput"&gt;Email address&lt;/label&gt;
@@ -466,7 +466,7 @@
                         </div>
                     </form>
                 </div>
-                <div class="code-toggle" data-target="code-layout">Show Code</div>
+                <button type="button" class="code-toggle" data-target="code-layout" aria-controls="code-layout" aria-expanded="false">Show Code</button>
                 <pre class="component-code" id="code-layout"><code>&lt;form class="row g-3"&gt;
   &lt;div class="col-md-6"&gt;
     &lt;label for="inputEmail4" class="form-label"&gt;Email&lt;/label&gt;
@@ -516,7 +516,7 @@
                         </div>
                     </form>
                 </div>
-                <div class="code-toggle" data-target="code-validation">Show Code</div>
+                <button type="button" class="code-toggle" data-target="code-validation" aria-controls="code-validation" aria-expanded="false">Show Code</button>
                 <pre class="component-code" id="code-validation"><code>&lt;!-- Valid Input --&gt;
 &lt;input type="text" class="form-control is-valid" value="Mark" required&gt;
 &lt;div class="valid-feedback"&gt;Looks good!&lt;/div&gt;
@@ -530,7 +530,7 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
+    <script src="js/docs.js"></script>
 </body>
 
 </html>

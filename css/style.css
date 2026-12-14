@@ -6,13 +6,37 @@
    ========================================================================== */
 
 :root {
-    /* ITATS Core Colors */
-    --bs-primary: #06469e;
-    --bs-primary-hover: #032b61;
-    --bs-primary-light: #e6effa;
+    /* ITATS semantic tokens: the stable vocabulary for new components. */
+    --itats-color-primary: #06469e;
+    --itats-color-primary-hover: #032b61;
+    --itats-color-primary-subtle: #e6effa;
+    --itats-color-accent: #f8b500;
+    --itats-color-accent-hover: #e0a300;
+    --itats-color-background: #F7FAFC;
+    --itats-color-surface: #FFFFFF;
+    --itats-color-text: #1A202C;
+    --itats-color-text-secondary: #4A5568;
+    --itats-color-text-tertiary: #566276;
+    --itats-color-border: #EDF2F7;
+    --itats-color-border-strong: #cbd5e1;
+    --itats-color-focus: rgba(6, 70, 158, 0.16);
 
-    --bs-accent: #f8b500;
-    --bs-accent-hover: #e0a300;
+    /* Component tokens map to semantic tokens. */
+    --itats-button-primary-bg: var(--itats-color-primary);
+    --itats-button-primary-bg-hover: var(--itats-color-primary-hover);
+    --itats-button-accent-bg: var(--itats-color-accent);
+    --itats-button-accent-bg-hover: var(--itats-color-accent-hover);
+    --itats-button-accent-fg: var(--itats-color-text);
+    --itats-field-border: var(--itats-color-border-strong);
+    --itats-field-focus-border: var(--itats-color-primary);
+
+    /* ITATS Core Colors */
+    --bs-primary: var(--itats-color-primary);
+    --bs-primary-hover: var(--itats-color-primary-hover);
+    --bs-primary-light: var(--itats-color-primary-subtle);
+
+    --bs-accent: var(--itats-color-accent);
+    --bs-accent-hover: var(--itats-color-accent-hover);
 
     --bs-danger: #dc3545;
     --bs-danger-bg-subtle: #f8d7da;
@@ -25,23 +49,23 @@
     --bs-info-bg-subtle: #cff4fc;
 
     /* Neutrals */
-    --bs-body-bg: #F7FAFC;
-    --bs-body-color: #1A202C;
-    --bs-surface: #FFFFFF;
-    --bs-border-color: #EDF2F7;
-    --bs-border-color-dark: #cbd5e1;
+    --bs-body-bg: var(--itats-color-background);
+    --bs-body-color: var(--itats-color-text);
+    --bs-surface: var(--itats-color-surface);
+    --bs-border-color: var(--itats-color-border);
+    --bs-border-color-dark: var(--itats-color-border-strong);
     --itats-surface-raised: #FFFFFF;
     --itats-surface-muted: #F8FAFC;
     --itats-surface-subtle: #F1F5F9;
     --itats-table-header-bg: #F1F5F9;
     --itats-table-stripe-bg: #FBFCFE;
     --itats-table-hover-bg: #EEF4FB;
-    --itats-focus-ring: rgba(6, 70, 158, 0.16);
+    --itats-focus-ring: var(--itats-color-focus);
 
     /* Typography Colors */
-    --bs-text-primary: #1A202C;
-    --bs-text-secondary: #4A5568;
-    --bs-text-tertiary: #718096;
+    --bs-text-primary: var(--itats-color-text);
+    --bs-text-secondary: var(--itats-color-text-secondary);
+    --bs-text-tertiary: var(--itats-color-text-tertiary);
 
     /* Typography Scale */
     --bs-font-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -148,30 +172,30 @@ a:hover {
 }
 
 .btn-primary {
-    background-color: var(--bs-primary);
-    border-color: var(--bs-primary);
+    background-color: var(--itats-button-primary-bg);
+    border-color: var(--itats-button-primary-bg);
 }
 
 .btn-primary:hover,
 .btn-primary:active,
 .btn-primary:focus {
-    background-color: var(--bs-primary-hover);
-    border-color: var(--bs-primary-hover);
+    background-color: var(--itats-button-primary-bg-hover);
+    border-color: var(--itats-button-primary-bg-hover);
     box-shadow: 0 0 0 0.25rem rgba(6, 70, 158, 0.25);
 }
 
 .btn-accent {
-    background-color: var(--bs-accent);
-    border-color: var(--bs-accent);
-    color: #fff;
+    background-color: var(--itats-button-accent-bg);
+    border-color: var(--itats-button-accent-bg);
+    color: var(--itats-button-accent-fg);
 }
 
 .btn-accent:hover,
 .btn-accent:active,
 .btn-accent:focus {
-    background-color: var(--bs-accent-hover);
-    border-color: var(--bs-accent-hover);
-    color: #fff;
+    background-color: var(--itats-button-accent-bg-hover);
+    border-color: var(--itats-button-accent-bg-hover);
+    color: var(--itats-button-accent-fg);
     box-shadow: 0 0 0 0.25rem rgba(248, 181, 0, 0.25);
 }
 
@@ -240,19 +264,19 @@ a:hover {
     font-family: var(--bs-font-sans-serif);
     font-size: 0.8125rem;
     padding: 8px 12px;
-    border-color: var(--bs-border-color-dark);
+    border-color: var(--itats-field-border);
 }
 
 .form-select {
     font-family: var(--bs-font-sans-serif);
     font-size: 0.8125rem;
     padding: 8px 36px 8px 12px;
-    border-color: var(--bs-border-color-dark);
+    border-color: var(--itats-field-border);
 }
 
 .form-control:focus,
 .form-select:focus {
-    border-color: var(--bs-primary);
+    border-color: var(--itats-field-focus-border);
     box-shadow: 0 0 0 0.25rem var(--itats-focus-ring);
 }
 
@@ -276,6 +300,19 @@ a:hover {
 .alert-success {
     background-color: var(--bs-success-bg-subtle);
     color: var(--bs-success-text);
+}
+
+/* Status badges need the emphasis foreground on subtle backgrounds. */
+.badge.bg-warning-subtle.text-warning {
+    color: var(--bs-warning-text-emphasis) !important;
+}
+
+.badge.bg-success-subtle.text-success {
+    color: var(--bs-success-text-emphasis) !important;
+}
+
+.badge.bg-danger-subtle.text-danger {
+    color: var(--bs-danger-text-emphasis) !important;
 }
 
 /* Typography Overrides */
@@ -397,6 +434,8 @@ h3,
 }
 
 .nav-group-title {
+    width: calc(100% - 24px);
+    min-height: 44px;
     display: flex;
     align-items: center;
     gap: 8px;
@@ -409,6 +448,9 @@ h3,
     transition: all 0.2s;
     margin: 2px 12px;
     border-radius: 6px;
+    border: 0;
+    background: transparent;
+    text-align: left;
 }
 
 .nav-group-title:hover {
@@ -426,6 +468,14 @@ h3,
     width: 16px;
     height: 16px;
     color: var(--bs-text-secondary);
+}
+
+.sidebar-section-label {
+    margin: 2px 12px;
+    padding: 10px 24px;
+    color: var(--itats-color-text);
+    font-size: 0.875rem;
+    font-weight: 600;
 }
 
 .nav-group-title[aria-expanded="true"] .chevron {
@@ -457,6 +507,7 @@ h3,
 
 .main-content {
     flex: 1;
+    min-width: 0;
     margin-left: 240px;
     padding: 48px;
 }
@@ -566,11 +617,31 @@ h3,
     transition: all 0.2s;
     margin-bottom: 24px;
     margin-top: -1px;
+    min-height: 44px;
+}
+
+@media (pointer: coarse) {
+    .btn,
+    .nav-sub-item,
+    .copy-btn,
+    .mobile-toggle {
+        min-height: 44px;
+    }
 }
 
 .code-toggle:hover {
     background: var(--bs-border-color);
     color: var(--bs-text-primary);
+}
+
+.nav-group-title:focus-visible,
+.code-toggle:focus-visible,
+.color-card:focus-visible,
+.service-color-copy:focus-visible,
+.copy-btn:focus-visible,
+.mobile-toggle:focus-visible {
+    outline: 2px solid var(--itats-color-primary);
+    outline-offset: 2px;
 }
 
 /* Dropdowns */
@@ -608,6 +679,16 @@ h3,
     overflow: hidden;
     border: 1px solid var(--bs-border-color);
     background: var(--bs-surface);
+    cursor: pointer;
+}
+
+.service-color-copy {
+    cursor: pointer;
+    border-radius: var(--bs-border-radius);
+}
+
+.service-color-copy:hover {
+    background: var(--itats-surface-muted);
 }
 
 .color-swatch {

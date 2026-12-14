@@ -38,7 +38,7 @@ For interactive components, also include the JS scripts right before your closin
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <!-- 2. Include ITATS Custom Scripts -->
-<script src="https://cdn.jsdelivr.net/gh/anwarsodik/design-system-itats@main/js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/anwarsodik/design-system-itats@main/js/runtime.js"></script>
 ```
 
 ### 3. Local Usage
@@ -46,12 +46,14 @@ If you have downloaded the files locally, host them in your project structure:
 
 ```html
 <link rel="stylesheet" href="css/style.css">
-<script src="js/script.js"></script>
+<script src="js/runtime.js"></script>
 ```
 
 ## 📚 Documentation
 
 Explore the following HTML pages included in this repository to view our detailed design guidelines and component live demos:
+
+The [adoption architecture](docs/adoption-architecture.md) records the current Bootstrap-first direction, planned component distribution paths, and versioning policy. Component packages and tagged releases described there are planned, not yet available.
 
 - **[Overview (index.html)](index.html):** Introduction and core principles.
 - **[Developer Guide (developer-guide.html)](developer-guide.html):** Panduan penggunaan manual dan agentic untuk developer.
@@ -72,7 +74,7 @@ Explore the following HTML pages included in this repository to view our detaile
 - **HTML5**
 - **CSS3 / Custom CSS Variables** (`css/style.css`)
 - **Bootstrap 5.3.3** (UI Framework Base)
-- **Vanilla JavaScript** (`js/script.js`)
+- **Vanilla JavaScript** (`js/runtime.js` for application behaviors; `js/docs.js` for the documentation site)
 - [Admin Dashboard - Data Mahasiswa](admin.html)
 - [Courses Management](example-courses.html)
 
